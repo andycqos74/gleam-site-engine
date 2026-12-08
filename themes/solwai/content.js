@@ -1,5 +1,5 @@
 // SolwAI content model: the single editable fields, the lists, and the content a new site starts with.
-// Home page copy is below; the six app pages' fields and lists are generated from apps.js.
+// Home page copy is below; the seven app pages' fields and lists are generated from apps.js.
 
 import { f } from '../../src/theme-api.js';
 import { APPS, listsOf } from './apps.js';
@@ -125,7 +125,7 @@ const HOME_COLLECTIONS = {
     label: 'App',
     fields: {
       name: { type: 'text', label: 'Name (a hyphen is set in a lighter font)', default: 'New app' },
-      mark: { type: 'select', label: 'Mark', options: { drum: 'Drum', organiser: 'This-Organiser', patrician: 'Unseen', luggage: 'Luggage', book: 'B-ook', gleam: 'Gleam', solwai: 'SolwAI' }, default: 'solwai' },
+      mark: { type: 'select', label: 'Mark', options: { drum: 'Drum', organiser: 'This-Organiser', patrician: 'Unseen', luggage: 'Luggage', book: 'B-ook', clacks: 'Clacks', gleam: 'Gleam', solwai: 'SolwAI' }, default: 'solwai' },
       label: { type: 'text', label: 'Label', default: '' },
       text: { type: 'textarea', label: 'Text', default: '' },
       more: { type: 'text', label: 'Link words', default: 'Read more →' },
@@ -205,6 +205,7 @@ const HOME_SEED = {
     { name: 'Unseen', mark: 'patrician', label: 'Backup', text: 'Back up Windows, Linux and Docker machines from one web dashboard, no VPN needed. Restore files in a few clicks.', url: '/unseen' },
     { name: 'Luggage', mark: 'luggage', label: 'Storage', text: 'Turns local disks, OneDrive and Google Drive into one drive with one file tree, and gives every file a permanent shareable link.', url: '/luggage' },
     { name: 'B-ook', mark: 'book', label: 'Bookings · Payments', text: 'Online booking for pitches, rooms and other resources. Customers find a slot, book and pay online, staff run everything from one calendar, and an AI assistant answers booking questions.', url: '/b-ook' },
+    { name: 'Clacks', mark: 'clacks', label: 'Phone answering · AI voice', text: 'An AI receptionist that answers your phone day and night. It answers simple questions from your own information, takes a message and reads it back, then sends you the follow-up tasks.', url: '/clacks' },
     { name: 'Gleam', mark: 'gleam', label: 'Websites · Edit in place', text: 'A website your staff edit right on the page. Click any text or photo to change it, and every change is recorded, so anything can be put back.', url: '/gleam' },
   ],
   offers: [

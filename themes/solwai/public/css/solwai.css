@@ -42,6 +42,7 @@
   --patrician-gold: oklch(74% 0.15 80);
   --patrician-purple: oklch(58% 0.20 300);
   --drum-accent: oklch(0.64 0.13 35);
+  --clacks-accent: oklch(0.55 0.13 265);
   --solwai-accent-on-navy: oklch(0.78 0.08 225);
   --organiser-accent-on-navy: oklch(0.76 0.10 200);
   --luggage-accent-on-navy: oklch(0.78 0.10 160);
@@ -73,6 +74,7 @@
 .page-unseen { --accent: var(--patrician-gold); --accent-on-navy: var(--patrician-gold-on-navy); --accent-2-on-navy: var(--patrician-purple-on-navy); --link-hover: var(--patrician-purple); }
 .page-luggage { --accent: var(--luggage-accent); --accent-on-navy: var(--luggage-accent-on-navy); }
 .page-book { --accent: #3E7D57; --accent-on-navy: #6FB389; }
+.page-clacks { --accent: var(--clacks-accent); --accent-on-navy: oklch(0.76 0.11 265); }
 .page-gleam { --accent: #80B13A; --accent-on-navy: #9CCB58; --link-hover: #5E8A22; }
 
 /* ---------- Base ---------- */

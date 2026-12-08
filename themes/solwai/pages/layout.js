@@ -12,7 +12,7 @@ export function head(k, { page, version }) {
 <script src="/js/anim-init.js?v=${version}"></script>`;
 }
 
-// Everything inside <body>. The home page's nav jumps to its sections; every other page lists the six apps.
+// Everything inside <body>. The home page's nav jumps to its sections; every other page lists the apps.
 export function layout(k, { page, body }) {
   const home = page === 'home';
   const app = APPS.find((a) => a.key === page);

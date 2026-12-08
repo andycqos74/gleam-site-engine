@@ -1,4 +1,4 @@
-// The six app pages. They share one template (pages/app.js); this file says what each one has: its address, mark
+// The seven app pages. They share one template (pages/app.js); this file says what each one has: its address, mark
 // and accent (styled in solwai.css as body.page-<key>), the sections in order, and the starting words.
 // Every word here becomes an editable field or list item, so editors change copy in place, not in this file.
 //
@@ -220,6 +220,47 @@ export const APPS = [
     ],
     cta: { title: 'Book, pay and manage in one place.', text: '', button: ['Get started', '/#contact'] },
     legal: [['Privacy policy', '/b-ook/privacy'], ['Terms of service', '/b-ook/terms']],
+  },
+  {
+    key: 'clacks',
+    path: '/clacks',
+    name: 'Clacks',
+    mark: 'clacks',
+    title: 'Clacks · SolwAI',
+    hero: {
+      title: 'Every call answered. Every message passed on.',
+      lead: 'Clacks is an AI receptionist for your phone line. It answers in your business\'s name, day and night, answers simple questions from your own information and takes a message. A few minutes after the call, the message is waiting in your website\'s admin and in your inbox.',
+      cta: ['Get started', '/#contact'],
+      cta2: ['How it works', '#how'],
+    },
+    sections: [
+      { type: 'intro', title: 'The calls you miss are the ones that matter', body: '<p>When you\'re with a customer, on a job or closed for the night, the phone rings out. Most callers won\'t leave a voicemail, and the ones who do leave half a number.</p><p><strong>Clacks picks up every time.</strong> It tells callers they\'re speaking to an AI assistant, helps where it can and makes sure nothing gets lost.</p>' },
+      { type: 'how', title: 'How it works' },
+      { type: 'features', title: 'What it does on every call' },
+      { type: 'panels' },
+      { type: 'closing', title: 'It never promises what you can\'t deliver', text: 'Clacks won\'t confirm a booking, quote a price or agree to anything it can\'t do. It says it will pass the message on and someone will get back to them. You stay in charge of every answer that matters.' },
+    ],
+    steps: [
+      ['Forward your number', 'Keep the number your customers already know and forward it to the one we give you. If our server is ever down, calls go straight to your mobile instead.'],
+      ['Tell it about your business', 'Your opening hours, services, common questions and any rules, such as "never quote prices". Clacks answers only from what you give it. Anything else becomes a message.'],
+      ['Get your messages', 'After each call, the message lands in your website\'s Admin → Messages with the caller\'s number, what they want and when suits them. It\'s emailed to you as well.'],
+    ],
+    features: [
+      ['A natural conversation', 'Callers talk normally and can interrupt, just as they would with a person. Replies start in about a second, in a British voice.'],
+      ['Answers from your own information', 'Opening hours, where you are, what you offer and your frequently asked questions. If it doesn\'t know, it says so and takes a message.'],
+      ['Messages read back to the caller', 'Clacks reads the name, callback number and request back before the call ends, and spells out surnames, so the details you get are right.'],
+      ['Follow-up tasks, written for you', 'After the call, AI reads the whole conversation and turns it into clear tasks: a price request, a callback, an appointment wanted on Thursday afternoon. Anything it\'s unsure about is flagged <strong>Please check</strong>.'],
+      ['Every call transcribed', 'Each message links to the full transcript, so you can see exactly what was said. Recording the audio is off unless you turn it on.'],
+      ['Checks what\'s free', 'If you take bookings with B-ook, callers can ask what\'s available and what it costs. Clacks gives them the web address to book, or takes a message.'],
+      ['Says your name properly', 'Tell it how to pronounce your business name, your street or anything else it gets wrong, and the next call uses it.'],
+      ['Limits you set', 'Cap the minutes it answers each month and set where calls go once it\'s reached. Long calls and silent lines are ended politely.'],
+    ],
+    panels: [
+      ['Gleam', 'One list for every enquiry', 'On a Gleam website, phone messages sit next to contact form messages in Admin → Messages. Filter by phone, tap to call back and mark each one as dealt with.'],
+      ['Privacy', 'UK GDPR-ready', 'Callers are told they\'re speaking to an AI assistant and that the call is transcribed. You choose how long transcripts are kept, and we act as your data processor under a written agreement.'],
+    ],
+    cta: { title: 'Never miss a call again.', text: 'Forward your line, tell Clacks about your business, and your next caller is answered.', button: ['Get started', '/#contact'] },
+    legal: [['Privacy policy', ''], ['Terms of service', '']],
   },
   {
     key: 'gleam',

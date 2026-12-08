@@ -11,6 +11,8 @@ const ROWS = {
   organiser: [[[11, 19], 'ink', [29, 37]], [[3, 45], 'var(--organiser-accent)'], [[17, 35], 'ink']],
   luggage: [[[6, 42], 'ink'], [[14, 34], 'var(--luggage-accent)'], [[23, 25], 'ink']],
   patrician: [[[17, 31], 'ink'], [[3, 45], 'var(--patrician-gold)'], [[3, 45], 'var(--patrician-purple)']],
+  // Clacks: three signal shutters over the accent stroke, a short bar beneath.
+  clacks: [[[11, 15], 'ink', [22, 26], [33, 37]], [[3, 45], 'var(--clacks-accent)'], [[17, 31], 'ink']],
   // Drum is not a TideMark product: three beats over a long accent stroke (from Drum.dc.html).
   drum: [[[8, 9], 'ink', [23.5, 24.5], [39, 40]], [[3, 45], 'var(--drum-accent)'], [[11, 37], 'ink']],
 };
@@ -37,7 +39,7 @@ export function appMark(mark, width, { cls } = {}) {
   return html`<img class="${['mark', cls].filter(Boolean).join(' ')}" src="${p.src}" alt="" width="${width}" height="${Math.round((width * p.h) / p.w)}" decoding="async">`;
 }
 
-export const MARKS = { drum: 'Drum', organiser: 'This-Organiser', patrician: 'Unseen', luggage: 'Luggage', book: 'B-ook', gleam: 'Gleam', solwai: 'SolwAI' };
+export const MARKS = { drum: 'Drum', organiser: 'This-Organiser', patrician: 'Unseen', luggage: 'Luggage', book: 'B-ook', clacks: 'Clacks', gleam: 'Gleam', solwai: 'SolwAI' };
 
 // Product wordmark: Quadrillion Light (This-Organiser, B-ook).
 export const wordmark = (name) => html`${String(name)}`;

@@ -15,7 +15,8 @@ export default {
   fields: FIELDS,
   collections: COLLECTIONS,
   seed: SEED,
-  contentUpdates: [],
+  // The Clacks card joins the home page's app list on sites that are already running.
+  contentUpdates: [{ key: 'clacks-app', append: ['apps'] }],
 
   pages: {
     '/': { key: 'home', render: home },

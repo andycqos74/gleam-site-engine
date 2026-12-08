@@ -8,7 +8,7 @@ import { createApp } from '../src/app.js';
 import { loadTheme } from '../src/theme.js';
 
 const solwai = await loadTheme({ theme: 'solwai' });
-const PAGES = ['/', '/drum', '/this-organiser', '/unseen', '/luggage', '/b-ook', '/gleam'];
+const PAGES = ['/', '/drum', '/this-organiser', '/unseen', '/luggage', '/b-ook', '/clacks', '/gleam'];
 let server; let base; let dataDir;
 
 before(async () => {
@@ -75,11 +75,21 @@ test('the home page carries the handover copy, figures and app cards', async () 
   assert.match(page, /Make AI pay its way in your business\./);
   assert.match(page, /data-count="">7,175</);
   assert.match(page, /12% → 35%/);
-  assert.match(page, /Apps with AI built in<\/span> · 6/);
+  assert.match(page, /Apps with AI built in<\/span> · 7/);
   assert.match(page, />Services<\/span> · 2/);
-  assert.equal((page.match(/class="card app-card"/g) ?? []).length, 6);
+  assert.equal((page.match(/class="card app-card"/g) ?? []).length, 7);
   assert.match(page, /wm-27">This-Organiser</);
   assert.match(page, /href="\/b-ook"/);
+  assert.match(page, /href="\/clacks"/);
+});
+
+test('the Clacks page: voice receptionist copy, its accent and mark', async () => {
+  const clacks = await (await fetch(`${base}/clacks`)).text();
+  assert.match(clacks, /<body class="page-clacks">/);
+  assert.match(clacks, /<a href="\/clacks" aria-current="page">Clacks<\/a>/);
+  assert.match(clacks, /Every call answered\. Every message passed on\./);
+  assert.equal((clacks.match(/class="cut"/g) ?? []).length, 10, '8 features and 2 panels');
+  assert.match(clacks, /var\(--clacks-accent\)/);
 });
 
 test('app pages: own accent, current nav link, sections from apps.js', async () => {
