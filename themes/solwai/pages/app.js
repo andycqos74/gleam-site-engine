@@ -1,4 +1,4 @@
-// The app page template ("Red Hat" design), shared by all six apps. apps.js lists each app's sections.
+// The app page template ("Red Hat" design), shared by all the apps. apps.js lists each app's sections.
 
 import { html } from '../../../src/theme-api.js';
 import { appMark, wordmark } from '../marks.js';
